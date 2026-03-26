@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Large GIS files (shapefiles, GML, GeoPackage)
+data/*.gml
+data/*.gfs
+data/*.gpkg
+data/pfot172/
+data/pfot195_gis/
+data/pfot195_planos/
+data/*.zip
+
+# Large HTML maps (regenerable from script)
+data/mapa_pfot195_completo.html
+data/mapa_pfot195_172_completo.html
+data/mapa_pfot195_interactivo.html
+
+# Images
+data/*.png
+
+# Claude local settings
+.claude/
